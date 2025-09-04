@@ -1,5 +1,3 @@
-# Tutorial: Implementing `MigrationsInfrastructureTestBase` for a Custom EF Core Provider
-
 This guide explains how to implement the `MigrationsInfrastructureTestBase` from the Entity Framework Core test suite for a custom database provider. This is a crucial step to ensure your provider's migration logic is compatible with EF Core.
 
 This pattern uses Testcontainers for automated database provisioning, which is highly recommended for creating reliable, self-contained tests.
