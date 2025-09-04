@@ -236,7 +236,7 @@ namespace CmdScale.EntityFrameworkCore.TimescaleDB.FunctionalTests.Utils
 
 ## Implement the Test Class
 
-Finally, you can implement the `MigrationsInfrastructureTestBase`. The setup is now clean, and the tests will pass. The backward-compatibility tests (`Can_diff_against_*`) require providing model snapshot files. You can find an example of them [here]().
+Finally, you can implement the `MigrationsInfrastructureTestBase`. The setup is now clean, and the tests will pass. The backward-compatibility tests (`Can_diff_against_*`) require providing model snapshot files. You can find an example of them [here](https://github.com/cmdscale/CmdScale.EntityFrameworkCore.TimescaleDB/tree/main/CmdScale.EntityFrameworkCore.TimescaleDB.FunctionalTests/Snapshots).
 
 **`TimescaleDbMigrationsInfrastructureTests.cs`**
 
