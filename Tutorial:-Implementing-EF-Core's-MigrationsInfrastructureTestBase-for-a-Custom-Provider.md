@@ -370,3 +370,8 @@ This complete setup:
 
 Great work!
 
+## Resources
+
+- https://learn.microsoft.com/en-us/ef/core/providers/writing-a-provider
+- https://github.com/dotnet/efcore/tree/main/test/EFCore.Relational.Specification.Tests
+- https://github.com/dotnet/efcore/tree/main/test/EFCore.Sqlite.FunctionalTests
