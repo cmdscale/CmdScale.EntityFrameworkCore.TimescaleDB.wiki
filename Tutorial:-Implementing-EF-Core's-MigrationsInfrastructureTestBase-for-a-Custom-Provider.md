@@ -375,3 +375,4 @@ Great work!
 - https://learn.microsoft.com/en-us/ef/core/providers/writing-a-provider
 - https://github.com/dotnet/efcore/tree/main/test/EFCore.Relational.Specification.Tests
 - https://github.com/dotnet/efcore/tree/main/test/EFCore.Sqlite.FunctionalTests
+- https://github.com/npgsql/npgsql/tree/main/test
